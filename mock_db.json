@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": "default-creator-id",
+      "email": "creator@zypit.live",
+      "username": "prime_streamer",
+      "password": "password123",
+      "is_creator": true,
+      "display_name": "Prime Streamer ⚡",
+      "bio": "Professional esports player and dynamic live content creator.",
+      "avatar_url": "https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=150"
+    },
+    {
+      "id": "default-viewer-id",
+      "email": "viewer@zypit.live",
+      "username": "gamer_jack",
+      "password": "password123",
+      "is_creator": false,
+      "display_name": "Gamer Jack",
+      "bio": "Tipping enthusiast and hardcore interactive games fan.",
+      "avatar_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150"
+    },
+    {
+      "id": "mock-user-w8albga",
+      "email": "parth.ajit705@gmail.com",
+      "username": "Hero",
+      "password": "12345678",
+      "is_creator": true,
+      "display_name": "Hero",
+      "bio": "",
+      "avatar_url": ""
+    },
+    {
+      "id": "mock-user-1io7k3m",
+      "email": "parth.ajit7052@gmail.com",
+      "username": "Hero111111",
+      "password": "12345678",
+      "is_creator": true,
+      "display_name": "Hero111111",
+      "bio": "",
+      "avatar_url": ""
+    }
+  ],
+  "rooms": [
+    {
+      "id": "mock-room-1",
+      "title": "Interactive Speedrun! Viewer vs Creator Chess Games 🏆",
+      "creator_id": "default-creator-id",
+      "creator_username": "prime_streamer",
+      "status": "live",
+      "viewer_count": 1420,
+      "created_at": "2026-05-24T07:51:17.273Z",
+      "tips_amount": 320
+    },
+    {
+      "id": "mock-room-2",
+      "title": "Trivia Arena! Win points and climb the active leaderboard 🧠",
+      "creator_id": "default-creator-id",
+      "creator_username": "prime_streamer",
+      "status": "live",
+      "viewer_count": 850,
+      "created_at": "2026-05-24T06:51:17.273Z",
+      "tips_amount": 150
+    },
+    {
+      "id": "mock-room-g7s8p0a",
+      "title": "hehehehe",
+      "creator_id": "mock-user-1io7k3m",
+      "creator_username": "Hero111111",
+      "status": "ended",
+      "viewer_count": 167,
+      "created_at": "2026-05-24T07:55:12.790Z",
+      "tips_amount": 0,
+      "ended_at": "2026-05-24T07:55:59.966Z"
+    },
+    {
+      "id": "mock-room-mv5xa3s",
+      "title": "12345",
+      "creator_id": "mock-user-1io7k3m",
+      "creator_username": "Hero111111",
+      "status": "live",
+      "viewer_count": 356,
+      "created_at": "2026-05-24T08:18:28.552Z",
+      "tips_amount": 0
+    }
+  ],
+  "tips": []
+}
